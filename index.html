@@ -164,10 +164,13 @@
     <!-- Add CapCut Codes -->
     <div class="pastel-card p-4 space-y-3">
       <h3 class="font-bold text-sm text-gray-800">🔑 เติมสต็อกโค้ด CapCut Pro (ส่งออโต้)</h3>
-      <select id="adminCodeProduct" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm">
-        <option value="cc7">CapCut Pro 7 วัน (50.-)</option>
-        <option value="cc30">CapCut Pro 30 วัน (130.-)</option>
-      </select>
+                <select id="adminCodeProduct" class="w-full px-3 py-2 rounded-xl border border-pink-200 focus:outline-none focus:border-pink-400 text-xs">
+            <option value="cc7">CapCut Pro 7 วัน (50.-)</option>
+            <option value="cc30">CapCut Pro 30 วัน (130.-)</option>
+            <option value="canva7">Canva Pro 7 วัน (15.-)</option>
+            <option value="canva30">Canva Pro 30 วัน (30.-)</option>
+          </select>
+
       <textarea id="adminCodesInput" rows="3" placeholder="วางโค้ดบรรทัดละ 1 โค้ด เช่น&#10;CODE-1111&#10;CODE-2222" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm"></textarea>
       <button onclick="addCodes()" class="btn-pink px-4 py-2 rounded-xl text-xs font-bold">เพิ่มโค้ดเข้าสต็อก</button>
       <div id="stockSummary" class="text-xs text-gray-600 bg-pink-50 p-3 rounded-xl"></div>
@@ -184,13 +187,12 @@
   </main>
 
   <script>
-        const DEFAULT_PRODUCTS = [
+            const DEFAULT_PRODUCTS = [
       { id: 'cc7', name: 'CapCut Pro 7 วัน', price: 50, type: 'code', icon: '🎬', desc: 'ใช้งานได้บนมือถือ • ส่งโค้ดอัตโนมัติทันทีหลังแนบสลิป' },
       { id: 'cc30', name: 'CapCut Pro 30 วัน', price: 130, type: 'code', icon: '🎬', desc: 'ใช้งานได้บนมือถือ • ส่งโค้ดอัตโนมัติทันทีหลังแนบสลิป' },
-      { id: 'canva7', name: 'Canva Pro 7 วัน', price: 15, type: 'email', icon: '🎨', desc: 'กรอกอีเมลเพื่อรับคำเชิญเข้าร่วมทีม (แอดมินเช็กสลิปและดึงเข้าทีม)' },
-      { id: 'canva30', name: 'Canva Pro 30 วัน', price: 30, type: 'email', icon: '🎨', desc: 'กรอกอีเมลเพื่อรับคำเชิญเข้าร่วมทีม (แอดมินเช็กสลิปและดึงเข้าทีม)' }
+      { id: 'canva7', name: 'Canva Pro 7 วัน', price: 15, type: 'code', icon: '🎨', desc: 'ส่งลิงก์เชิญ/โค้ดอัตโนมัติทันทีหลังแนบสลิป' },
+      { id: 'canva30', name: 'Canva Pro 30 วัน', price: 30, type: 'code', icon: '🎨', desc: 'ส่งลิงก์เชิญ/โค้ดอัตโนมัติทันทีหลังแนบสลิป' }
     ];
-
 
     function loadData(key, fallback) {
       try {
