@@ -39,9 +39,10 @@
           <p class="text-xs text-gray-400">LINE: @649xaycx</p>
         </div>
       </div>
-      <button onclick="toggleAdmin()" class="text-xs font-semibold px-3 py-1.5 rounded-full bg-pink-50 text-pink-500 border border-pink-200 hover:bg-pink-100">
-        ⚙️ หลังบ้าน (แอดมิน)
+         <button onclick="toggleAdmin()" aria-label="เข้าสู่ระบบ" class="w-9 h-9 flex items-center justify-center rounded-full bg-pink-50 text-pink-500 border border-pink-200 hover:bg-pink-100 text-base">
+        👤
       </button>
+
     </div>
   </header>
 
@@ -183,11 +184,13 @@
   </main>
 
   <script>
-    const DEFAULT_PRODUCTS = [
+        const DEFAULT_PRODUCTS = [
       { id: 'cc7', name: 'CapCut Pro 7 วัน', price: 50, type: 'code', icon: '🎬', desc: 'ใช้งานได้บนมือถือ • ส่งโค้ดอัตโนมัติทันทีหลังแนบสลิป' },
       { id: 'cc30', name: 'CapCut Pro 30 วัน', price: 130, type: 'code', icon: '🎬', desc: 'ใช้งานได้บนมือถือ • ส่งโค้ดอัตโนมัติทันทีหลังแนบสลิป' },
+      { id: 'canva7', name: 'Canva Pro 7 วัน', price: 15, type: 'email', icon: '🎨', desc: 'กรอกอีเมลเพื่อรับคำเชิญเข้าร่วมทีม (แอดมินเช็กสลิปและดึงเข้าทีม)' },
       { id: 'canva30', name: 'Canva Pro 30 วัน', price: 30, type: 'email', icon: '🎨', desc: 'กรอกอีเมลเพื่อรับคำเชิญเข้าร่วมทีม (แอดมินเช็กสลิปและดึงเข้าทีม)' }
     ];
+
 
     function loadData(key, fallback) {
       try {
